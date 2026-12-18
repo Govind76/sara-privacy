@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy of Sara, a personal life organiser for Android. What Sara stores, which permissions it asks for and why.">
+<title>Sara Privacy Policy</title>
+<style>
+  body{font-family:Roboto,Arial,sans-serif;background:#050B14;color:#D5E4F0;margin:0;line-height:1.6}
+  main{max-width:820px;margin:0 auto;padding:28px 20px 70px}
+  h1{color:#fff;font-size:28px;margin:0 0 4px}
+  h2{color:#7FE3FF;font-size:19px;margin:36px 0 8px;letter-spacing:.02em}
+  h3{color:#fff;font-size:16px;margin:20px 0 6px}
+  p,li{font-size:15.5px}
+  ul{padding-left:20px}
+  .small{color:#8CA3B5;font-size:13.5px}
+  .box{border:1px solid #1E3550;background:#0B1A2C;border-radius:10px;padding:12px 16px;margin:14px 0}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0}
+  td,th{border:1px solid #1E3550;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#0B1A2C;color:#7FE3FF}
+  code{color:#9FD8F0;font-size:12.5px;word-break:break-all}
+  a{color:#7FE3FF}
+  nav a{display:inline-block;margin:2px 10px 2px 0;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Sara Privacy Policy</h1>
+<p class="small">Last updated: 18 December 2026 &middot; App: Sara &middot; Contact: <a href="mailto:newpicksar@gmail.com">newpicksar@gmail.com</a></p>
+
+<nav class="small">
+<a href="#short">Short version</a><a href="#stored">What Sara stores</a><a href="#protect">Protection</a><a href="#leave">What can leave your phone</a><a href="#permissions">Permissions</a><a href="#health">Health Connect</a><a href="#backup">Backups</a><a href="#rights">Your choices</a><a href="#contact">Contact</a>
+</nav>
+
+<h2 id="short">The short version</h2>
+<div class="box">
+<p>Sara is a personal life organiser for Android: tasks, money, habits, health numbers, diary, books, business notes, music, a morning routine and a voice assistant. <b>Everything you put into Sara is stored on your phone.</b> Sara has no user accounts, no ads and no analytics. The app does not upload your notes, photos, money, habits, diary or health data to any server of ours, because we do not run a server that receives your data. We do not sell or share your personal data.</p>
+</div>
+
+<h2 id="stored">What Sara stores on your phone</h2>
+<ul>
+<li>Tasks, goals, dreams, notes, reminders and private files (Life Vault).</li>
+<li>Photos and albums (Gallery), including photos you take inside Sara or choose from your phone.</li>
+<li>Diary entries, stories and saved words.</li>
+<li>Income, spending, bills and money settings (Finance).</li>
+<li>Habits, habit logs and check-ins; time capsules; morning routine progress.</li>
+<li>Business and book records that you type in, and book covers you choose.</li>
+<li>Steps, sleep, heart and body numbers that you allow Sara to read from Health Connect (see the Health Connect section).</li>
+<li>If you set up the "Hi Sara" voice match: a numeric voiceprint made on your phone from a few short samples. <b>No voice recording is kept.</b></li>
+<li>Your settings and preferences, and whether your Sara Premium subscription is active.</li>
+</ul>
+<p>All of this is kept in Sara's private storage on your phone, which other apps cannot read.</p>
+
+<h2 id="protect">How it is protected</h2>
+<ul>
+<li>The Vault database is encrypted with SQLCipher.</li>
+<li>Gallery photos and diary entries are encrypted with AES-256-GCM. The key is held in the Android Keystore of your phone.</li>
+<li>Backup files are encrypted with a key made from the password you choose (PBKDF2-HMAC-SHA256 and AES-256-GCM). We cannot recover your password. Without it, the backup cannot be opened.</li>
+<li>You can switch on a lock for the Vault, so Sara asks you to confirm it is you before opening it.</li>
+</ul>
+<p>No method of storing data is perfect, and we cannot promise absolute security. Keep your phone locked and your backup password safe.</p>
+
+<h2 id="leave">What can leave your phone</h2>
+<p>Sara has no server of its own that receives your data. The internet is used only for the things below.</p>
+<table>
+<tr><th>Service</th><th>What happens</th></tr>
+<tr><td>Android speech recognition</td><td>When you speak a command, Sara uses the speech recognition built into your phone. On most phones this is a Google service, and depending on your phone your audio may be processed by that service under Google's own privacy policy. Sara does not send your voice to any server of its own.</td></tr>
+<tr><td>Text to speech</td><td>Sara speaks with your phone's text-to-speech engine. The text she speaks is handled by that engine (usually Google's), on your phone or as your phone's settings decide.</td></tr>
+<tr><td>Voice models (alphacephei.com)</td><td>After you tap download, Sara fetches one small voice model package (about 49 MB, used for the "Hi Sara" wake word and the voice match) from alphacephei.com, the Vosk project. Like any website, it can see your IP address during the download. After that the models run on your phone.</td></tr>
+<tr><td>Translation models (Google ML Kit)</td><td>The English helper for Hindi writing translates on your phone. Its language model is downloaded once from Google. Your text is not sent for translation.</td></tr>
+<tr><td>Google Play</td><td>Sara Premium subscriptions, purchases and app updates are handled by Google Play. Payment details go to Google. We never see your card number. Sara only learns whether your subscription is active.</td></tr>
+<tr><td>Your web browser</td><td>A few buttons open your browser, for example a web search for a business idea you tapped, or Google Play's subscription page. That site then follows its own privacy policy.</td></tr>
+</table>
+<p>If you email us, we see your email address and your message, and we use them only to answer you.</p>
+
+<h2 id="permissions">Permissions Sara asks for, one by one</h2>
+<p>Sara asks only for what a feature needs, and asks when you first use that feature. You can turn any permission off in Android settings at any time. The feature that needs it then stops, and the rest of Sara keeps working.</p>
+<table>
+<tr><th>Permission</th><th>What Sara uses it for</th><th>If you say no</th></tr>
+
+<tr><td><b>Microphone</b><br><code>RECORD_AUDIO</code></td>
+<td>To hear your voice commands. If you switch on "Listen when the app is closed", Sara also listens on your phone for the words "Hi Sara". While waiting for that wake word, the sound is checked on your phone and is not recorded, stored or sent anywhere. Once Sara is woken, your command is handled by Android speech recognition (see above). The microphone is also used for the voice-match setup, which keeps only numbers (a voiceprint), never a recording. Listening when the app is closed is off until you switch it on, and Android shows a notification while it is on.</td>
+<td>Voice commands, "Hi Sara" and voice match do not work. You can still use Sara by touch.</td></tr>
+
+<tr><td><b>Camera</b><br><code>CAMERA</code></td>
+<td>To take photos inside Sara's Gallery. The camera is used only while the camera screen is open. Photos you take are saved encrypted inside Sara.</td>
+<td>You cannot take photos inside Sara. You can still choose existing photos.</td></tr>
+
+<tr><td><b>Notifications</b><br><code>POST_NOTIFICATIONS</code></td>
+<td>Task reminders, your daily briefings, the morning alarm, the music player controls, the voice-model download progress and the notice that Sara is listening.</td>
+<td>No reminders or alerts appear.</td></tr>
+
+<tr><td><b>Exact alarms</b><br><code>SCHEDULE_EXACT_ALARM</code> (Android 12 and older), <code>USE_EXACT_ALARM</code> (Android 13 and newer)</td>
+<td>So your task reminders and your morning alarm go off at the exact minute you set, and not a few minutes late.</td>
+<td>Reminders and the alarm may be late.</td></tr>
+
+<tr><td><b>Full-screen alerts</b><br><code>USE_FULL_SCREEN_INTENT</code></td>
+<td>So the morning alarm and urgent reminders can open full screen when your phone is locked, like an alarm clock does.</td>
+<td>The alarm shows only as a normal notification.</td></tr>
+
+<tr><td><b>Display over other apps</b><br><code>SYSTEM_ALERT_WINDOW</code></td>
+<td>So Sara can open her own screen on top of the lock screen or another app when you wake her with "Hi Sara", or when your morning alarm rings. Sara does not read, record or change what other apps show. You can turn this off in Sara's Settings ("Show over lock screen").</td>
+<td>Sara shows a notification instead of opening over other apps.</td></tr>
+
+<tr><td><b>Music and video files</b><br><code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code> (Android 13 and newer), <code>READ_EXTERNAL_STORAGE</code> (Android 12 and older)</td>
+<td>So Sara's Music screen can list and play the songs and videos in the folder you choose (the default folder is "Sara"). Sara reads their names and details only to build your list. Sara does not copy them, change them or send them anywhere. Sara needs no permission to choose photos: when you add a photo, Android's own picker opens and you select it.</td>
+<td>Music cannot show your songs and videos.</td></tr>
+
+<tr><td><b>Write to storage</b><br><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 and older only)</td>
+<td>So backup files and diary exports can be saved in Download/Sara on older phones. Newer Android versions do not need this permission.</td>
+<td>Backups and exports cannot be saved to Download.</td></tr>
+
+<tr><td><b>Internet and network state</b><br><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+<td>For the voice-model download, Google speech recognition and text to speech, Google ML Kit translation models, Google Play (subscription and updates), and to check whether you are on Wi-Fi before a large download.</td>
+<td>These features stop. Everything stored on your phone still works.</td></tr>
+
+<tr><td><b>Start when the phone restarts</b><br><code>RECEIVE_BOOT_COMPLETED</code></td>
+<td>So your reminders, briefings and morning alarm are set again after a restart, and so listening for "Hi Sara" resumes if you switched it on.</td>
+<td>After a restart you must open Sara once to set your reminders and alarm again.</td></tr>
+
+<tr><td><b>Keep the phone awake briefly</b><br><code>WAKE_LOCK</code></td>
+<td>So the alarm, music, listening and downloads are not cut off when the screen turns off.</td>
+<td>These features may stop when the screen turns off.</td></tr>
+
+<tr><td><b>Foreground services</b><br><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+<td>Android requires these, with a visible notification, for the three things Sara does in the background: listening for "Hi Sara" (only if you turn it on), downloading the voice models, and playing music.</td>
+<td>These features cannot run in the background.</td></tr>
+
+<tr><td><b>Health Connect (read only)</b><br>13 permissions, listed below</td>
+<td>To show your own health numbers inside Sara. Optional.</td>
+<td>The Health screen stays empty. Everything else works.</td></tr>
+</table>
+
+<h3>Apps on your phone (no permission needed)</h3>
+<p>Sara reads the list of apps that have a launcher icon, so it can show your app dock and open an app when you say "open" and its name. This list is used only on your phone and is never sent anywhere. Sara also checks whether Health Connect, a speech recognition service and a text-to-speech engine are installed.</p>
+
+<h2 id="health">Health Connect</h2>
+<p>If you allow it, Sara reads the following data from Health Connect. Access is <b>read only</b>: Sara never writes or changes anything in Health Connect.</p>
+<table>
+<tr><th>Data (permission)</th><th>Why Sara reads it</th></tr>
+<tr><td>Steps (<code>READ_STEPS</code>)</td><td>Your steps today and the hourly steps chart.</td></tr>
+<tr><td>Distance (<code>READ_DISTANCE</code>)</td><td>Kilometres moved today.</td></tr>
+<tr><td>Floors climbed (<code>READ_FLOORS_CLIMBED</code>)</td><td>Floors climbed today.</td></tr>
+<tr><td>Active calories and total calories burned (<code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>)</td><td>Energy used today.</td></tr>
+<tr><td>Heart rate (<code>READ_HEART_RATE</code>)</td><td>Your current heart rate and the last 24 hours, on the Health screen.</td></tr>
+<tr><td>Resting heart rate (<code>READ_RESTING_HEART_RATE</code>)</td><td>Your resting heart rate.</td></tr>
+<tr><td>Heart rate variability (<code>READ_HEART_RATE_VARIABILITY</code>)</td><td>A heart rate variability (HRV) card for the last 24 hours.</td></tr>
+<tr><td>Oxygen saturation (<code>READ_OXYGEN_SATURATION</code>)</td><td>Your SpO2 card for the last 24 hours, when your watch or phone records it.</td></tr>
+<tr><td>Sleep (<code>READ_SLEEP</code>)</td><td>Last night's sleep and your sleep over recent days.</td></tr>
+<tr><td>Exercise (<code>READ_EXERCISE</code>)</td><td>Workout minutes today.</td></tr>
+<tr><td>Body fat and lean body mass (<code>READ_BODY_FAT</code>, <code>READ_LEAN_BODY_MASS</code>)</td><td>Body composition, when a smart scale or watch records it.</td></tr>
+</table>
+<p>Sara uses this data only to show it to you and to prepare your daily summary and suggestions inside the app, on your phone. We do not sell it, share it with anyone, use it for advertising, or send it to any server. Sara's use of information received from Health Connect follows the Health Connect permissions policy of Google Play, including its Limited Use requirements. You can withdraw access at any time in Health Connect or in Android settings. Sara does not diagnose any condition and does not give medical advice. Talk to a doctor about your health.</p>
+
+<h2 id="backup">Backups and exports</h2>
+<ul>
+<li>"Back up now" creates one encrypted file in Download/Sara/Backups on your phone. You choose where to keep copies. The backup covers your vault, gallery, money, habits, time capsules, business, books, animal spirit records and your diary (entries, books, pictures and saved words). Restoring on a new phone seals everything again with that phone's key.</li>
+<li>You can also export diary entries as plain text or Markdown files into Download/Sara/Diary. Those exported files are <b>not</b> encrypted, so keep them safe.</li>
+<li>If you share a photo or a file, Sara makes a normal copy for the app you share it with, after you agree.</li>
+<li>Android's own cloud backup is switched off for Sara. Nothing is copied to Google Drive unless you copy a backup file there yourself.</li>
+</ul>
+
+<h2>No ads, no tracking, no selling</h2>
+<p>Sara shows no ads, contains no analytics, advertising or tracking tools, and does not sell or share your personal data.</p>
+
+<h2>Children</h2>
+<p>Sara is not made for children and is not aimed at them. We do not knowingly collect data from children.</p>
+
+<h2 id="rights">Your choices and deleting your data</h2>
+<ul>
+<li>You can change or delete any item inside Sara at any time.</li>
+<li>Turning off a permission in Android settings stops the matching feature.</li>
+<li>Uninstalling Sara removes everything it stores on your phone. Backup and export files in Download/Sara belong to you and stay until you delete them.</li>
+<li>Because your data lives on your phone and we hold none of it, we cannot see, export or delete it for you. If you email us about data we may hold (such as your email messages), we will answer.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date. If a change affects how your data is used, Sara will tell you in the app.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions or requests: <a href="mailto:newpicksar@gmail.com">newpicksar@gmail.com</a></p>
+</main>
+</body>
+</html>
